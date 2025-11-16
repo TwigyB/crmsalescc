@@ -1,21 +1,21 @@
 <html lang="es-es">
-    <link 
-    rel="stylesheet" 
-    href="https://boxicons@2.1.4/css/boxicons.min.css"
-    />
-    <link rel="stylesheet" href="login.css">
+    <!-- Íconos y estilos -->
+    <link rel="stylesheet" href="../style/login.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title >CRM Sales CallCenter</title>
+
 </head>
 <body>
     <div class="enrollar">
-        <form action="">
+        <form id="loginForm" action="">
             <h1>Login</h1>
         <div class="caja-tipificar">
             <input 
             type="texto"
+            id="usuario"
             placeholder="Usuario"
             required
             />
@@ -23,6 +23,7 @@
         </div>
         <div class="caja-tipificar">
             <input type="password"
+            id="password"
             placeholder="Password"
             required
             />
@@ -41,7 +42,10 @@
     <div class="registro-enlace">
         <p>¿No tienes cuenta aún? <a href="#"></a></p>
     </div>
+    <p id="mensaje"></p>
         </form>
     </div>
+    <!-- 🔗 Enlazamos el archivo JavaScript externo -->
+       <script src="../javascript/login.js"></script>
 </body>
 </html>
